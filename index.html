@@ -1,0 +1,1254 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PENYU PREMIUMZ - Jasa SMM Tercepat & Terpercaya</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #00a896;
+            --primary-dark: #008e7a;
+            --secondary: #ff9f1c;
+            --dark: #1a1a2e;
+            --light: #f8f9fa;
+            --success: #2ecc71;
+            --warning: #f39c12;
+            --danger: #e74c3c;
+            --gradient: linear-gradient(135deg, #00a896 0%, #008e7a 100%);
+            --shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            --radius: 12px;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        header {
+            background: var(--gradient);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .logo-icon {
+            font-size: 2.2rem;
+            color: var(--secondary);
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2));
+        }
+        
+        .logo-text {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            font-size: 1.8rem;
+            color: white;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+        
+        .logo-text span {
+            color: var(--secondary);
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.05rem;
+            transition: all 0.3s ease;
+            padding: 8px 0;
+            position: relative;
+        }
+        
+        nav a:hover {
+            color: var(--secondary);
+        }
+        
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background-color: var(--secondary);
+            transition: width 0.3s ease;
+        }
+        
+        nav a:hover::after {
+            width: 100%;
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        
+        /* Hero Section */
+        .hero {
+            padding: 80px 0;
+            background: linear-gradient(rgba(26, 26, 46, 0.9), rgba(26, 26, 46, 0.9)), url('https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .hero h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 3.2rem;
+            font-weight: 900;
+            margin-bottom: 20px;
+            line-height: 1.2;
+            text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+        
+        .hero h1 span {
+            color: var(--secondary);
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        
+        .highlight-badge {
+            display: inline-block;
+            background: var(--gradient);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            box-shadow: var(--shadow);
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        /* Price Section */
+        .price-section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .section-title h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: var(--dark);
+            position: relative;
+            display: inline-block;
+            padding-bottom: 15px;
+        }
+        
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--gradient);
+            border-radius: 2px;
+        }
+        
+        .section-title p {
+            color: #666;
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin: 15px auto 0;
+        }
+        
+        .price-category {
+            background: white;
+            border-radius: var(--radius);
+            padding: 30px;
+            margin-bottom: 40px;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .price-category:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        .category-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        
+        .category-icon {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-right: 15px;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(0, 168, 150, 0.1);
+            border-radius: 50%;
+        }
+        
+        .category-title h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--dark);
+        }
+        
+        .category-title p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+        
+        .price-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        
+        .price-item {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+        
+        .price-item:hover {
+            background: white;
+            border-color: var(--primary);
+            transform: translateY(-5px);
+        }
+        
+        .price-info h4 {
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: var(--dark);
+            margin-bottom: 5px;
+        }
+        
+        .price-info p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        .price-amount {
+            font-weight: 800;
+            font-size: 1.5rem;
+            color: var(--primary);
+        }
+        
+        .discount-badge {
+            background: var(--secondary);
+            color: white;
+            font-weight: 700;
+            font-size: 0.8rem;
+            padding: 4px 10px;
+            border-radius: 20px;
+            margin-top: 5px;
+            display: inline-block;
+        }
+        
+        /* Order Section */
+        .order-section {
+            padding: 80px 0;
+            background: var(--gradient);
+            color: white;
+        }
+        
+        .order-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: var(--radius);
+            padding: 40px;
+            box-shadow: var(--shadow);
+        }
+        
+        .order-title {
+            color: var(--dark);
+            text-align: center;
+            margin-bottom: 30px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2rem;
+            font-weight: 900;
+        }
+        
+        .order-form .form-group {
+            margin-bottom: 25px;
+        }
+        
+        .order-form label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--dark);
+        }
+        
+        .order-form select,
+        .order-form input {
+            width: 100%;
+            padding: 14px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+        
+        .order-form select:focus,
+        .order-form input:focus {
+            border-color: var(--primary);
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(0, 168, 150, 0.2);
+        }
+        
+        .order-summary {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 30px 0;
+        }
+        
+        .summary-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+        }
+        
+        .summary-item.total {
+            font-weight: 800;
+            font-size: 1.2rem;
+            color: var(--primary);
+            border-top: 2px solid #e0e0e0;
+            padding-top: 15px;
+            margin-top: 15px;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 16px 35px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: none;
+            font-family: 'Poppins', sans-serif;
+            text-decoration: none;
+        }
+        
+        .btn-primary {
+            background: var(--gradient);
+            color: white;
+            box-shadow: 0 5px 15px rgba(0, 168, 150, 0.3);
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 168, 150, 0.4);
+        }
+        
+        .btn-block {
+            width: 100%;
+            display: block;
+        }
+        
+        /* Info Section */
+        .info-section {
+            padding: 80px 0;
+        }
+        
+        .info-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .info-card {
+            background: white;
+            border-radius: var(--radius);
+            padding: 30px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease;
+        }
+        
+        .info-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .info-card i {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        
+        .info-card h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--dark);
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 60px 0 30px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-column h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: var(--secondary);
+        }
+        
+        .footer-column ul {
+            list-style: none;
+        }
+        
+        .footer-column ul li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-column ul li a {
+            color: #bbb;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-column ul li a:hover {
+            color: var(--secondary);
+        }
+        
+        .contact-info {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            color: #bbb;
+        }
+        
+        .contact-info i {
+            color: var(--primary);
+            margin-right: 10px;
+            font-size: 1.2rem;
+        }
+        
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-icons a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            border-radius: 50%;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+        }
+        
+        .social-icons a:hover {
+            background: var(--primary);
+            transform: translateY(-5px);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #bbb;
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive */
+        @media (max-width: 992px) {
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2.2rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-content {
+                position: relative;
+            }
+            
+            nav {
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: var(--gradient);
+                padding: 0;
+                max-height: 0;
+                overflow: hidden;
+                transition: max-height 0.5s ease;
+                box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+            }
+            
+            nav.active {
+                max-height: 300px;
+                padding: 20px 0;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .hero h1 {
+                font-size: 2.3rem;
+            }
+            
+            .highlight-badge {
+                font-size: 1rem;
+                padding: 10px 20px;
+            }
+            
+            .price-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .order-container {
+                padding: 30px 20px;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            
+            .category-title h3 {
+                font-size: 1.5rem;
+            }
+            
+            .price-item {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .price-amount {
+                margin-top: 10px;
+            }
+        }
+        
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.8s ease forwards;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <div class="logo-icon"><i class="fas fa-turtle"></i></div>
+                <div class="logo-text">PENYU<span>PREMIUMZ</span></div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#pricelist">Pricelist</a></li>
+                    <li><a href="#order">Pesan</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-content fade-in">
+            <h1>BOOST SOSMED MU <span>CEPAT & AMAN</span></h1>
+            <p class="highlight-badge">DISKON 5% SETIAP PEMBELIAN!</p>
+            <p>Layanan SMM tercepat dengan proses 1 menit - 3 jam. 100% garansi aman dan berkualitas. Support 24/7 untuk kebutuhan boost sosial media Anda.</p>
+            <a href="#order" class="btn btn-primary" style="margin-top: 20px;">PESAN SEKARANG</a>
+        </div>
+    </section>
+
+    <!-- Pricelist Section -->
+    <section class="price-section" id="pricelist">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>PRICELIST PENYU PREMIUMZ</h2>
+                <p>Harga terjangkau dengan kualitas premium untuk semua kebutuhan sosial media Anda</p>
+            </div>
+            
+            <!-- Like TikTok Biasa -->
+            <div class="price-category fade-in">
+                <div class="category-header">
+                    <div class="category-icon">
+                        <i class="fab fa-tiktok"></i>
+                    </div>
+                    <div class="category-title">
+                        <h3>🪽 Like TikTok [Biasa] 🪽</h3>
+                        <p>Like TikTok biasa dengan proses cepat</p>
+                    </div>
+                </div>
+                <div class="price-grid" id="tiktok-like-biasa"></div>
+            </div>
+            
+            <!-- Like TikTok Indonesia -->
+            <div class="price-category fade-in">
+                <div class="category-header">
+                    <div class="category-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="category-title">
+                        <h3>🪽 Like TikTok [100% Indonesia] 🪽</h3>
+                        <p>Like TikTok dari pengguna Indonesia asli</p>
+                    </div>
+                </div>
+                <div class="price-grid" id="tiktok-like-indo"></div>
+            </div>
+            
+            <!-- Views TikTok -->
+            <div class="price-category fade-in">
+                <div class="category-header">
+                    <div class="category-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <div class="category-title">
+                        <h3>✨ Views TikTok ✨</h3>
+                        <p>Tingkatkan views TikTok Anda dengan cepat</p>
+                    </div>
+                </div>
+                <div class="price-grid" id="tiktok-views"></div>
+            </div>
+            
+            <!-- Followers TikTok -->
+            <div class="price-category fade-in">
+                <div class="category-header">
+                    <div class="category-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="category-title">
+                        <h3>🔥 Followers TikTok 🔥</h3>
+                        <p>Tambah followers TikTok dengan aman</p>
+                    </div>
+                </div>
+                <div class="price-grid" id="tiktok-followers"></div>
+            </div>
+            
+            <!-- Like Instagram -->
+            <div class="price-category fade-in">
+                <div class="category-header">
+                    <div class="category-icon">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <div class="category-title">
+                        <h3>👻 Like Instagram [Like IG Indo] 👻</h3>
+                        <p>Like Instagram dari pengguna Indonesia</p>
+                    </div>
+                </div>
+                <div class="price-grid" id="instagram-like"></div>
+            </div>
+            
+            <!-- Followers Instagram -->
+            <div class="price-category fade-in">
+                <div class="category-header">
+                    <div class="category-icon">
+                        <i class="fas fa-user-plus"></i>
+                    </div>
+                    <div class="category-title">
+                        <h3>💦 Followers Instagram [Folls Indo] 💦</h3>
+                        <p>Followers Instagram asli dari Indonesia</p>
+                    </div>
+                </div>
+                <div class="price-grid" id="instagram-followers"></div>
+            </div>
+            
+            <!-- WhatsApp Channel -->
+            <div class="price-category fade-in">
+                <div class="category-header">
+                    <div class="category-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <div class="category-title">
+                        <h3>🚀 Pengikut Saluran WhatsApp [Permanen] 🚀</h3>
+                        <p>Tambah pengikut saluran WhatsApp Anda</p>
+                    </div>
+                </div>
+                <div class="price-grid" id="whatsapp-channel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section class="order-section" id="order">
+        <div class="container">
+            <div class="order-container fade-in">
+                <h2 class="order-title">PESAN LAYANAN</h2>
+                <form class="order-form" id="orderForm">
+                    <div class="form-group">
+                        <label for="service">Pilih Layanan</label>
+                        <select id="service" name="service" required>
+                            <option value="" disabled selected>-- Pilih Layanan --</option>
+                            <option value="like-tiktok-biasa">Like TikTok [Biasa]</option>
+                            <option value="like-tiktok-indo">Like TikTok [100% Indonesia]</option>
+                            <option value="views-tiktok">Views TikTok</option>
+                            <option value="followers-tiktok-biasa">Followers TikTok [Biasa]</option>
+                            <option value="followers-tiktok-real">Followers TikTok [100% Real User]</option>
+                            <option value="like-instagram">Like Instagram</option>
+                            <option value="followers-instagram">Followers Instagram</option>
+                            <option value="whatsapp-channel">Pengikut Saluran WhatsApp</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="package">Pilih Paket</label>
+                        <select id="package" name="package" required>
+                            <option value="" disabled selected>-- Pilih Paket --</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="link">Link Target</label>
+                        <input type="url" id="link" name="link" placeholder="https://..." required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="quantity">Jumlah (jika berlaku)</label>
+                        <input type="number" id="quantity" name="quantity" min="1" placeholder="Masukkan jumlah" value="1">
+                    </div>
+                    
+                    <div class="order-summary">
+                        <h4 style="margin-bottom: 15px; color: var(--dark);">Ringkasan Pesanan</h4>
+                        <div class="summary-item">
+                            <span>Layanan:</span>
+                            <span id="summary-service">-</span>
+                        </div>
+                        <div class="summary-item">
+                            <span>Paket:</span>
+                            <span id="summary-package">-</span>
+                        </div>
+                        <div class="summary-item">
+                            <span>Harga:</span>
+                            <span id="summary-price">Rp 0</span>
+                        </div>
+                        <div class="summary-item">
+                            <span>Diskon (5%):</span>
+                            <span id="summary-discount">Rp 0</span>
+                        </div>
+                        <div class="summary-item total">
+                            <span>Total Bayar:</span>
+                            <span id="summary-total">Rp 0</span>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-block">Pesan Sekarang</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Section -->
+    <section class="info-section" id="info">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>KENAPA PILIH PENYU PREMIUMZ?</h2>
+                <p>Kami memberikan pelayanan terbaik untuk kepuasan Anda</p>
+            </div>
+            
+            <div class="info-cards">
+                <div class="info-card fade-in">
+                    <i class="fas fa-bolt"></i>
+                    <h3>Proses Super Cepat</h3>
+                    <p>Proses paling cepat 1 menit sampai 3 jam. Belum masuk? Silahkan hubungi kami!</p>
+                </div>
+                
+                <div class="info-card fade-in">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>100% Aman & Terpercaya</h3>
+                    <p>Layanan kami aman dan terjamin. Tidak ada penipuan, garansi uang kembali.</p>
+                </div>
+                
+                <div class="info-card fade-in">
+                    <i class="fas fa-headset"></i>
+                    <h3>Customer Support 24/7</h3>
+                    <p>Tim support kami siap membantu Anda kapan saja melalui WhatsApp dan Telegram.</p>
+                </div>
+                
+                <div class="info-card fade-in">
+                    <i class="fas fa-tags"></i>
+                    <h3>Harga Terjangkau</h3>
+                    <p>Dapatkan diskon 5% setiap pembelian. Harga paling bersaing di pasaran.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column fade-in">
+                    <h3>PENYU PREMIUMZ</h3>
+                    <p>Layanan jasa SMM tercepat dan terpercaya untuk meningkatkan popularitas akun sosial media Anda.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column fade-in">
+                    <h3>INFORMASI PENTING</h3>
+                    <ul>
+                        <li><a href="#">Cara Order</a></li>
+                        <li><a href="#">Syarat & Ketentuan</a></li>
+                        <li><a href="#">Kebijakan Privasi</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column fade-in">
+                    <h3>HUBUNGI KAMI</h3>
+                    <div class="contact-info">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>+62 812-3456-7890</span>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fab fa-telegram"></i>
+                        <span>@penyupremiumz</span>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fas fa-envelope"></i>
+                        <span>cs@penyupremiumz.com</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright fade-in">
+                <p>© 2023 PENYU PREMIUMZ. All rights reserved. | Website dibuat dengan ❤️ untuk kebutuhan SMM Anda</p>
+                <p style="margin-top: 10px; font-size: 0.8rem; color: #999;">
+                    <strong>Catatan Penting:</strong> Akun tidak boleh di private agar proses berjalan dengan lancar. 
+                    Suntik followers/like/views menggunakan link profile/video/saluran yang benar.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Data pricelist
+        const pricelistData = {
+            "like-tiktok-biasa": [
+                { name: "140 Like", price: 3000 },
+                { name: "190 Like", price: 3500 },
+                { name: "270 Like", price: 5000 },
+                { name: "350 Like", price: 6500 },
+                { name: "450 Like", price: 8500 },
+                { name: "550 Like", price: 10500 },
+                { name: "650 Like", price: 12000 },
+                { name: "750 Like", price: 13500 },
+                { name: "850 Like", price: 15500 },
+                { name: "950 Like", price: 17500 },
+                { name: "1100 Like", price: 20000 }
+            ],
+            "like-tiktok-indo": [
+                { name: "100 Like [100% Indonesia]", price: 4500 },
+                { name: "200 Like [100% Indonesia]", price: 7500 },
+                { name: "500 Like [100% Indonesia]", price: 20000 },
+                { name: "1000 Like [100% Indonesia]", price: 38000 }
+            ],
+            "views-tiktok": [
+                { name: "1.000 Views", price: 2000 },
+                { name: "2.000 Views", price: 4000 },
+                { name: "5.000 Views", price: 5000 },
+                { name: "10.000 Views", price: 7000 },
+                { name: "25.000 Views", price: 15000 },
+                { name: "40.000 Views", price: 18000 },
+                { name: "50.000 Views", price: 20000 },
+                { name: "70.000 Views", price: 25000 },
+                { name: "90.000 Views", price: 30000 },
+                { name: "100.000 Views", price: 35000 }
+            ],
+            "followers-tiktok-biasa": [
+                { name: "100 Followers", price: 4000 },
+                { name: "200 Followers", price: 8000 },
+                { name: "300 Followers", price: 12000 },
+                { name: "400 Followers", price: 16000 },
+                { name: "500 Followers", price: 20000 },
+                { name: "600 Followers", price: 24000 },
+                { name: "700 Followers", price: 28000 },
+                { name: "800 Followers", price: 32000 },
+                { name: "900 Followers", price: 36000 },
+                { name: "1.000 Followers", price: 40000 }
+            ],
+            "followers-tiktok-real": [
+                { name: "100 Followers [100% Real]", price: 8000 },
+                { name: "200 Followers [100% Real]", price: 16000 },
+                { name: "300 Followers [100% Real]", price: 24000 },
+                { name: "400 Followers [100% Real]", price: 32000 },
+                { name: "500 Followers [100% Real]", price: 40000 },
+                { name: "600 Followers [100% Real]", price: 48000 },
+                { name: "700 Followers [100% Real]", price: 56000 },
+                { name: "800 Followers [100% Real]", price: 64000 },
+                { name: "900 Followers [100% Real]", price: 72000 },
+                { name: "1.000 Followers [100% Real]", price: 80000 }
+            ],
+            "like-instagram": [
+                { name: "100 Like IG Indo", price: 4000 },
+                { name: "200 Like IG Indo", price: 8000 },
+                { name: "300 Like IG Indo", price: 12000 },
+                { name: "400 Like IG Indo", price: 16000 },
+                { name: "500 Like IG Indo", price: 20000 },
+                { name: "600 Like IG Indo", price: 20400, originalPrice: 24000 },
+                { name: "700 Like IG Indo", price: 23800, originalPrice: 28000 },
+                { name: "800 Like IG Indo", price: 27200, originalPrice: 32000 },
+                { name: "900 Like IG Indo", price: 30600, originalPrice: 36000 },
+                { name: "1000 Like IG Indo", price: 34000, originalPrice: 40000 }
+            ],
+            "followers-instagram": [
+                { name: "100 Followers IG Indo", price: 5000 },
+                { name: "200 Followers IG Indo", price: 10000 },
+                { name: "300 Followers IG Indo", price: 15000 },
+                { name: "400 Followers IG Indo", price: 20000 },
+                { name: "500 Followers IG Indo", price: 25000 },
+                { name: "600 Followers IG Indo", price: 30000 },
+                { name: "700 Followers IG Indo", price: 35000 },
+                { name: "800 Followers IG Indo", price: 40000 },
+                { name: "900 Followers IG Indo", price: 45000 },
+                { name: "1000 Followers IG Indo", price: 50000 }
+            ],
+            "whatsapp-channel": [
+                { name: "100 Pengikut WA", price: 6000 },
+                { name: "200 Pengikut WA", price: 11000 },
+                { name: "300 Pengikut WA", price: 17000 },
+                { name: "400 Pengikut WA", price: 24000 },
+                { name: "500 Pengikut WA", price: 31000 },
+                { name: "600 Pengikut WA", price: 37000 },
+                { name: "700 Pengikut WA", price: 44000 },
+                { name: "800 Pengikut WA", price: 51000 }
+            ]
+        };
+
+        // DOM Elements
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mainNav = document.getElementById('mainNav');
+        const serviceSelect = document.getElementById('service');
+        const packageSelect = document.getElementById('package');
+        const orderForm = document.getElementById('orderForm');
+        const quantityInput = document.getElementById('quantity');
+        
+        // Summary elements
+        const summaryService = document.getElementById('summary-service');
+        const summaryPackage = document.getElementById('summary-package');
+        const summaryPrice = document.getElementById('summary-price');
+        const summaryDiscount = document.getElementById('summary-discount');
+        const summaryTotal = document.getElementById('summary-total');
+        
+        // Initialize price items
+        document.addEventListener('DOMContentLoaded', function() {
+            // Render all price items
+            renderPriceItems('tiktok-like-biasa', pricelistData['like-tiktok-biasa']);
+            renderPriceItems('tiktok-like-indo', pricelistData['like-tiktok-indo']);
+            renderPriceItems('tiktok-views', pricelistData['views-tiktok']);
+            renderPriceItems('tiktok-followers', [...pricelistData['followers-tiktok-biasa'], ...pricelistData['followers-tiktok-real']]);
+            renderPriceItems('instagram-like', pricelistData['like-instagram']);
+            renderPriceItems('instagram-followers', pricelistData['followers-instagram']);
+            renderPriceItems('whatsapp-channel', pricelistData['whatsapp-channel']);
+            
+            // Mobile menu toggle
+            mobileMenuBtn.addEventListener('click', function() {
+                mainNav.classList.toggle('active');
+                const icon = mobileMenuBtn.querySelector('i');
+                if (mainNav.classList.contains('active')) {
+                    icon.classList.remove('fa-bars');
+                    icon.classList.add('fa-times');
+                } else {
+                    icon.classList.remove('fa-times');
+                    icon.classList.add('fa-bars');
+                }
+            });
+            
+            // Service select change
+            serviceSelect.addEventListener('change', function() {
+                updatePackageOptions();
+                updateOrderSummary();
+            });
+            
+            // Package select change
+            packageSelect.addEventListener('change', updateOrderSummary);
+            
+            // Quantity input change
+            quantityInput.addEventListener('input', updateOrderSummary);
+            
+            // Form submission
+            orderForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Get form values
+                const service = serviceSelect.value;
+                const packageVal = packageSelect.value;
+                const link = document.getElementById('link').value;
+                const quantity = quantityInput.value;
+                
+                if (!service || !packageVal || !link) {
+                    alert('Harap lengkapi semua data pemesanan!');
+                    return;
+                }
+                
+                // Get selected package data
+                const packageData = pricelistData[service][packageVal];
+                const price = packageData.price;
+                const discount = price * 0.05;
+                const total = price - discount;
+                
+                // Create WhatsApp message
+                const message = `Halo PENYU PREMIUMZ! Saya ingin memesan:\n\n` +
+                                `Layanan: ${serviceSelect.options[serviceSelect.selectedIndex].text}\n` +
+                                `Paket: ${packageSelect.options[packageSelect.selectedIndex].text}\n` +
+                                `Link: ${link}\n` +
+                                `Jumlah: ${quantity}\n` +
+                                `Harga: Rp ${price.toLocaleString('id-ID')}\n` +
+                                `Diskon 5%: Rp ${discount.toLocaleString('id-ID')}\n` +
+                                `Total: Rp ${total.toLocaleString('id-ID')}\n\n` +
+                                `Silahkan proses pesanan saya.`;
+                
+                // Encode message for WhatsApp
+                const encodedMessage = encodeURIComponent(message);
+                const whatsappURL = `https://wa.me/6282161429908?text=${encodedMessage}`;
+                
+                // Open WhatsApp
+                window.open(whatsappURL, '_blank');
+                
+                // Reset form
+                orderForm.reset();
+                packageSelect.innerHTML = '<option value="" disabled selected>-- Pilih Paket --</option>';
+                updateOrderSummary();
+                
+                // Show success message
+                alert('Pesanan berhasil! Anda akan diarahkan ke WhatsApp untuk konfirmasi.');
+            });
+            
+            // Close mobile menu when clicking a link
+            document.querySelectorAll('nav a').forEach(link => {
+                link.addEventListener('click', function() {
+                    mainNav.classList.remove('active');
+                    mobileMenuBtn.querySelector('i').classList.remove('fa-times');
+                    mobileMenuBtn.querySelector('i').classList.add('fa-bars');
+                });
+            });
+            
+            // Animation on scroll
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('fade-in');
+                    }
+                });
+            }, observerOptions);
+            
+            document.querySelectorAll('.price-category, .info-card, .footer-column, .section-title').forEach(el => {
+                observer.observe(el);
+            });
+        });
+        
+        // Function to render price items
+        function renderPriceItems(containerId, items) {
+            const container = document.getElementById(containerId);
+            if (!container) return;
+            
+            container.innerHTML = '';
+            
+            items.forEach(item => {
+                const priceItem = document.createElement('div');
+                priceItem.className = 'price-item';
+                
+                const hasDiscount = item.originalPrice && item.originalPrice > item.price;
+                const discountPercent = hasDiscount ? Math.round((1 - item.price/item.originalPrice) * 100) : 0;
+                
+                priceItem.innerHTML = `
+                    <div class="price-info">
+                        <h4>${item.name}</h4>
+                        <p>Proses 1 menit - 3 jam</p>
+                        ${hasDiscount ? `<div class="discount-badge">DISKON ${discountPercent}%</div>` : ''}
+                    </div>
+                    <div class="price-amount">Rp ${item.price.toLocaleString('id-ID')}</div>
+                `;
+                
+                container.appendChild(priceItem);
+            });
+        }
+        
+        // Function to update package options
+        function updatePackageOptions() {
+            const service = serviceSelect.value;
+            const packages = pricelistData[service] || [];
+            
+            // Clear current options
+            packageSelect.innerHTML = '<option value="" disabled selected>-- Pilih Paket --</option>';
+            
+            // Add new options
+            packages.forEach((pkg, index) => {
+                const option = document.createElement('option');
+                option.value = index;
+                option.textContent = `${pkg.name} - Rp ${pkg.price.toLocaleString('id-ID')}`;
+                packageSelect.appendChild(option);
+            });
+        }
+        
+        // Function to update order summary
+        function updateOrderSummary() {
+            const service = serviceSelect.value;
+            const packageIndex = packageSelect.value;
+            const quantity = parseInt(quantityInput.value) || 1;
+            
+            if (!service || packageIndex === "" || isNaN(packageIndex)) {
+                summaryService.textContent = '-';
+                summaryPackage.textContent = '-';
+                summaryPrice.textContent = 'Rp 0';
+                summaryDiscount.textContent = 'Rp 0';
+                summaryTotal.textContent = 'Rp 0';
+                return;
+            }
+            
+            const packageData = pricelistData[service][packageIndex];
+            const price = packageData.price * quantity;
+            const discount = price * 0.05;
+            const total = price - discount;
+            
+            summaryService.textContent = serviceSelect.options[serviceSelect.selectedIndex].text;
+            summaryPackage.textContent = packageSelect.options[packageSelect.selectedIndex].text;
+            summaryPrice.textContent = `Rp ${price.toLocaleString('id-ID')}`;
+            summaryDiscount.textContent = `Rp ${discount.toLocaleString('id-ID')}`;
+            summaryTotal.textContent = `Rp ${total.toLocaleString('id-ID')}`;
+        }
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
